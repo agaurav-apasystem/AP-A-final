@@ -1,0 +1,20 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        # Install dependencies cleanly (faster, consistent builds)
+        - npm ci
+    build:
+      commands:
+        # Build the Next.js app for production
+        - npm run build
+  artifacts:
+    # Next.js stores its build output in the `.next` directory
+    baseDirectory: .next
+    files:
+      - '**/*'
+  cache:
+    paths:
+      # Cache node_modules to speed up subsequent builds
+      - node_modules/**/*
