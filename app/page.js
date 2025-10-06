@@ -17,8 +17,9 @@ export default function Home() {
                 className="title-heading-banner animate-box animated animate__animated"
                 data-animate="animate__fadeInLeft"
               >
-                AP&A SYSTEM, Transforming Businesses with Smart People & Smarter Tech
+                AP&A SYSTEM, <br /><span>Transforming Businesses with Smart People & Smarter Tech</span>
               </h1>
+              
               <div className="banner-heading">
                 <div
                   className="banner-video-content order-xl-1 order-2 animate-box animated animate__animated"
@@ -120,11 +121,12 @@ export default function Home() {
                   <ul className="check-list">
 
                     <li><a href="/services/it-solutions">IT Solutions</a></li>
+                    <li><a href="/services/annual-support-maintenance">Annual Support Maintainance</a></li>
                     <li><a href="/services/hr-recruitment">HR Recruitement</a></li>
                     <li><a href="/services/social-media-management">Social Media Management</a></li>
                     <li><a href="/services/branding-marketing">Branding & Marketing</a></li>
                     <li><a href="/services/digital-marketing">Digital Marketing</a></li>
-                    <li><a href="/services/annual-support-maintenance">Annual Support Maintainance</a></li>
+                    
                   </ul>
                 </div>
                 <div
@@ -460,7 +462,7 @@ export default function Home() {
                           data-animate="animate__fadeInUp"
                         >
                           <h5>
-                            Partner with AP&A , take your brand to the next
+                            Partner with AP&A SYSTEM, take your brand to the next
                             level.
                           </h5>
                           <div className="link-wrapper">
@@ -1037,7 +1039,7 @@ export default function Home() {
                     </h2>
                     <p>
                       Discover how businesses like yours achieved outstanding growth
-                      with AP&A's expert digital marketing solutions.
+                      with AP&A SYSTEM's expert digital marketing solutions.
                     </p>
                   </div>
                 </div>
@@ -1048,8 +1050,42 @@ export default function Home() {
                 <div className="swiper swiperTestimonial">
                   <div className="swiper-wrapper">
 
+                    <div className="swiper-slide">
+                      <div className="card card-testimonial">
+                        <div className="stars">
+                          <i className="fa-solid fa-star" />
+                          <i className="fa-solid fa-star" />
+                          <i className="fa-solid fa-star" />
+                          <i className="fa-solid fa-star" />
+                          <i className="fa-solid fa-star" />
+                        </div>
+                        <div className="d-flex flex-row align-items-center justify-content-between">
+                          <div className="d-flex flex-row gspace-2">
+
+                            <div className="d-flex flex-column">
+
+                              <p className="testimonial-description">
+                                We’ve implemented this HMS across multiple departments, and it has been a game-changer. The system is secure, user-friendly, and customizable to our needs. It has significantly reduced manual errors and paperwork.
+                              </p>
+                              <div className="d-flex flex-row align-items-center justify-content-between">
+                                <div className="d-flex flex-row gspace-2">
+
+                                  <div className="d-flex flex-column">
+                                    <span className="profile-name">Dr. Anil Mehta</span>
+                                    <p className="profile-info">Hospital Administrator</p>
+                                  </div>
+                                </div>
+                                <i className="fa-solid fa-3x fa-quote-right accent-color"></i>
+                              </div>
+
+                            </div>
+                          </div>
+                          {/* <i className="fa-solid fa-3x fa-quote-right accent-color" /> */}
+                        </div>
 
 
+                      </div>
+                    </div>
 
                     <div className="swiper-slide">
                       <div className="card card-testimonial">
@@ -1066,18 +1102,17 @@ export default function Home() {
                             <div className="d-flex flex-column">
 
                               <p className="testimonial-description">
-                                “From SEO to paid ads, AP&A SYSTEM nailed every aspect of our
-                                campaign.
+                                The School Management System from AP&A SYSTEM has completely modernized how our school operates. Attendance, fee management, and report generation are now quick and accurate. It has saved our teachers a lot of time.
                               </p>
-                              <div class="d-flex flex-row align-items-center justify-content-between">
-                                <div class="d-flex flex-row gspace-2">
+                              <div className="d-flex flex-row align-items-center justify-content-between">
+                                <div className="d-flex flex-row gspace-2">
 
-                                  <div class="d-flex flex-column">
-                                    <span class="profile-name">Ram Raghvendra</span>
-                                    <p class="profile-info">Branding & Marketing </p>
+                                  <div className="d-flex flex-column">
+                                    <span className="profile-name">Mrs. Sunita Sharma</span>
+                                    <p className="profile-info">Principal</p>
                                   </div>
                                 </div>
-                                <i class="fa-solid fa-3x fa-quote-right accent-color"></i>
+                                <i className="fa-solid fa-3x fa-quote-right accent-color"></i>
                               </div>
 
                             </div>
@@ -1088,6 +1123,7 @@ export default function Home() {
 
                       </div>
                     </div>
+
                     <div className="swiper-slide">
                       <div className="card card-testimonial">
                         <div className="stars">
@@ -1103,18 +1139,17 @@ export default function Home() {
                             <div className="d-flex flex-column">
 
                               <p className="testimonial-description">
-                                “We've worked with many agencies before, but AP&A SYSTEM stands
-                                out.
+                                The Hotel Management System has simplified our daily operations. From reservations to billing and housekeeping, everything is now fully automated and easy to monitor. It has greatly improved guest satisfaction and staff efficiency.
                               </p>
-                              <div class="d-flex flex-row align-items-center justify-content-between">
-                                <div class="d-flex flex-row gspace-2">
+                              <div className="d-flex flex-row align-items-center justify-content-between">
+                                <div className="d-flex flex-row gspace-2">
 
-                                  <div class="d-flex flex-column">
-                                    <span class="profile-name">James Peterson</span>
-                                    <p class="profile-info">COO, BrightWave</p>
+                                  <div className="d-flex flex-column">
+                                    <span className="profile-name">Mr. Rohit Malhotra</span>
+                                    <p className="profile-info">General Manager</p>
                                   </div>
                                 </div>
-                                <i class="fa-solid fa-3x fa-quote-right accent-color"></i>
+                                <i className="fa-solid fa-3x fa-quote-right accent-color"></i>
                               </div>
 
                             </div>
@@ -1125,79 +1160,7 @@ export default function Home() {
 
                       </div>
                     </div>
-                    <div className="swiper-slide">
-                      <div className="card card-testimonial">
-                        <div className="stars">
-                          <i className="fa-solid fa-star" />
-                          <i className="fa-solid fa-star" />
-                          <i className="fa-solid fa-star" />
-                          <i className="fa-solid fa-star" />
-                          <i className="fa-solid fa-star" />
-                        </div>
-                        <div className="d-flex flex-row align-items-center justify-content-between">
-                          <div className="d-flex flex-row gspace-2">
 
-                            <div className="d-flex flex-column">
-
-                              <p className="testimonial-description">
-                                “Their data-driven approach and creative solutions
-                                gave us an edge over competitors.””
-                              </p>
-                              <div class="d-flex flex-row align-items-center justify-content-between">
-                                <div class="d-flex flex-row gspace-2">
-
-                                  <div class="d-flex flex-column">
-                                    <span class="profile-name">RP Mahapatra</span>
-                                    <p class="profile-info">IT Solutions</p>
-                                  </div>
-                                </div>
-                                <i class="fa-solid fa-3x fa-quote-right accent-color"></i>
-                              </div>
-
-                            </div>
-                          </div>
-                          {/* <i className="fa-solid fa-3x fa-quote-right accent-color" /> */}
-                        </div>
-
-
-                      </div>
-                    </div>
-                    <div className="swiper-slide">
-                      <div className="card card-testimonial">
-                        <div className="stars">
-                          <i className="fa-solid fa-star" />
-                          <i className="fa-solid fa-star" />
-                          <i className="fa-solid fa-star" />
-                          <i className="fa-solid fa-star" />
-                          <i className="fa-solid fa-star" />
-                        </div>
-                        <div className="d-flex flex-row align-items-center justify-content-between">
-                          <div className="d-flex flex-row gspace-2">
-
-                            <div className="d-flex flex-column">
-
-                              <p className="testimonial-description">
-                                “AP&A SYSTEM completely transformed our online presence!”
-                              </p>
-                              <div class="d-flex flex-row align-items-center justify-content-between">
-                                <div class="d-flex flex-row gspace-2">
-
-                                  <div class="d-flex flex-column">
-                                    <span class="profile-name">Emma Richard</span>
-                                    <p class="profile-info">Entrepreneur , California</p>
-                                  </div>
-                                </div>
-                                <i class="fa-solid fa-3x fa-quote-right accent-color"></i>
-                              </div>
-
-                            </div>
-                          </div>
-                          {/* <i className="fa-solid fa-3x fa-quote-right accent-color" /> */}
-                        </div>
-
-
-                      </div>
-                    </div>
                      <div className="swiper-slide">
                       <div className="card card-testimonial">
                         <div className="stars">
@@ -1213,18 +1176,17 @@ export default function Home() {
                             <div className="d-flex flex-column">
 
                               <p className="testimonial-description">
-                                “AP&A nailed every aspect of our
-                                campaign.”
+                                We were looking for a scalable HR solution, and this system exceeded our expectations. It provides complete transparency and helps our team stay organized and motivated. The support from AP&A SYSTEM has been excellent.
                               </p>
-                              <div class="d-flex flex-row align-items-center justify-content-between">
-                                <div class="d-flex flex-row gspace-2">
+                              <div className="d-flex flex-row align-items-center justify-content-between">
+                                <div className="d-flex flex-row gspace-2">
 
-                                  <div class="d-flex flex-column">
-                                    <span class="profile-name">Radha Kumari</span>
-                                    <p class="profile-info">Social Media Management</p>
+                                  <div className="d-flex flex-column">
+                                    <span className="profile-name">Mr. Arvind Sharma</span>
+                                    <p className="profile-info">CEO</p>
                                   </div>
                                 </div>
-                                <i class="fa-solid fa-3x fa-quote-right accent-color"></i>
+                                <i className="fa-solid fa-3x fa-quote-right accent-color"></i>
                               </div>
 
                             </div>
@@ -1251,17 +1213,17 @@ export default function Home() {
                             <div className="d-flex flex-column">
 
                               <p className="testimonial-description">
-                                “AP&A is Just Amazing !”
+                                Partnering with AP&A SYSTEM for our IT solutions was one of the best decisions we made. Their team understood our needs perfectly and delivered a robust system that improved our efficiency and security.
                               </p>
-                              <div class="d-flex flex-row align-items-center justify-content-between">
-                                <div class="d-flex flex-row gspace-2">
+                              <div className="d-flex flex-row align-items-center justify-content-between">
+                                <div className="d-flex flex-row gspace-2">
 
-                                  <div class="d-flex flex-column">
-                                    <span class="profile-name">Siddharth</span>
-                                    <p class="profile-info">HR & Recruitement </p>
+                                  <div className="d-flex flex-column">
+                                    <span className="profile-name">Mr. Rakesh Sinha</span>
+                                    <p className="profile-info">Founder & CEO</p>
                                   </div>
                                 </div>
-                                <i class="fa-solid fa-3x fa-quote-right accent-color"></i>
+                                <i className="fa-solid fa-3x fa-quote-right accent-color"></i>
                               </div>
 
                             </div>
@@ -1309,7 +1271,7 @@ export default function Home() {
                       Smart Steps. Powerful Results !
 
                     </p>
-                    <p>Start your journey with AP&A</p>
+                    <p>Start your journey with AP&A SYSTEM</p>
                     <div className="link-wrapper">
                       <a href="/contact">Get Started Now</a>
                       <i className="fa-solid fa-arrow-circle-right" />

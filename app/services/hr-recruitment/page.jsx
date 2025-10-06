@@ -8,9 +8,9 @@ export default function HRRecruitmentPage() {
       {/* Banner Section */}
       <div className="section-banner text-center">
         <div className="banner-layout-wrapper">
-          <div className="banner-layout py-5">
+          <div className="banner-layout-in banner-layout py-5">
             <h1 className="title-heading mb-3">HR & Recruitment</h1>
-            <p className="text-muted mx-auto" style={{ maxWidth: '600px' }}>
+            <p className="mx-auto" style={{ maxWidth: '600px' }}>
               Connecting top talent with visionary companies through smart recruitment strategies and people-first solutions.
             </p>
           </div>

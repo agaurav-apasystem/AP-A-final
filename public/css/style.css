@@ -1069,7 +1069,9 @@ body.lightmode .keep-dark .btn-accent{
 body.lightmode .banner-layout-wrapper::before {
     background-image: url('../images/regular-square-grids-4AL3FJ8-light.png');
 }
-
+.banner-layout-in{
+    gap: 20px 0px !important;
+}
 .banner-layout{
     display: flex;
     flex-direction: column;
@@ -1401,16 +1403,21 @@ body.lightmode .digital-process-banner{
 .title-heading-banner{
     display: inline-block;
     -webkit-background-clip: text;
+    line-height: 1;
     background-color: transparent;
     background-image: linear-gradient(340deg, var(--accent-transparent) 30%, var(--primary) 100%);
     /* -webkit-text-fill-color: transparent;
     -webkit-tap-highlight-color: transparent; */
+}
+.title-heading-banner span{
+    font-size:  68px;
 }
 
 .title-heading{
      display: inline-block;
     -webkit-background-clip: text;
     background-color: transparent;
+    line-height: 1;
     background-image: linear-gradient(284deg, var(--accent-transparent) 3%, var(--primary) 100%);
     color: #fff;
     /* -webkit-text-fill-color: transparent;
@@ -4469,7 +4476,12 @@ body.lightmode .cta-service-banner::before{
     }
     .title-heading-banner{
         background-image: linear-gradient(340deg, var(--accent-transparent) 10%, var(--primary) 100%);
+        text-align: center;
+        line-height: 1;
     }
+    .title-heading-banner span{
+    font-size:  38px;
+}
     .about-img-layout{
         width: 100%;
     }
@@ -5118,4 +5130,19 @@ body.lightmode .cta-service-banner::before{
   flex: 1; /* stretch cards to equal height */
   display: flex;
   flex-direction: column; /* so content stacks */
+}
+.card-service .service-icon-wrapper{
+    background: transparent;
+}
+
+.card-testimonial {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.swiper-slide {
+  display: flex;
+  height: auto; /* ensures it adapts to content but remains equal when flexed */
 }

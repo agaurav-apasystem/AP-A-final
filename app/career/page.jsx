@@ -110,10 +110,12 @@ export default function Careers() {
                         />
                       </div>
                       <div className="col">
+                        
                         <input
-                          type="text"
-                          name="message"
-                          placeholder="Message for AP&A"
+                          type="email"
+                          name="email"
+                          placeholder="Email"
+                          required
                         />
                       </div>
                     </div>
@@ -121,9 +123,9 @@ export default function Careers() {
                     <div className="row row-cols-md-2 row-cols-1 g-3">
                       <div className="col">
                         <input
-                          type="email"
-                          name="email"
-                          placeholder="Email"
+                          type="number"
+                          name="Phone"
+                          placeholder="Phone"
                           required
                         />
                       </div>
@@ -135,6 +137,17 @@ export default function Careers() {
                           required
                           className="file-input"
                         />
+                      </div>
+                    </div>
+
+                    <div className="row row-cols-md-1 row-cols-1 g-3">
+                      
+                      <div className="col">
+                        
+                        <textarea id="message" name="user_message" 
+                        rows="4" cols="50" placeholder="Type your message here...">
+                        </textarea>
+
                       </div>
                     </div>
 

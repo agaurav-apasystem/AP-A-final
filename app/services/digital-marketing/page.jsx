@@ -8,9 +8,9 @@ export default function DigitalMarketingPage() {
       {/* Banner Section */}
       <div className="section-banner text-center">
         <div className="banner-layout-wrapper">
-          <div className="banner-layout py-5">
+          <div className="banner-layout-in banner-layout py-5">
             <h1 className="title-heading mb-3">Digital Marketing</h1>
-            <p className="text-muted mx-auto" style={{ maxWidth: '600px' }}>
+            <p className="mx-auto" style={{ maxWidth: '600px' }}>
               Driving measurable growth through strategic campaigns, data-driven insights, and creative excellence.
             </p>
           </div>

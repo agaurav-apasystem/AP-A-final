@@ -8,9 +8,9 @@ export default function SocialMediaManagementPage() {
       {/* ✅ Banner Section */}
       <div className="section-banner text-center">
         <div className="banner-layout-wrapper">
-          <div className="banner-layout py-5">
+          <div className="banner-layout-in banner-layout py-5">
             <h1 className="title-heading mb-3">Social Media Management</h1>
-            <p className="text-muted mx-auto" style={{ maxWidth: '600px' }}>
+            <p className="mx-auto" style={{ maxWidth: '600px' }}>
               Elevate your brand with impactful social media strategies designed to grow engagement, visibility, and community.
             </p>
           </div>

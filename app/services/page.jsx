@@ -15,7 +15,7 @@ const page = () => {
                 className="title-heading animate-box animated animate__animated"
                 data-animate="animate__fadeInRight"
               >
-                Services @AP&A!
+                Services @ AP&A SYSTEM!
               </h2>
               <nav className="breadcrumb">
                 <a href="/" className="gspace-2">

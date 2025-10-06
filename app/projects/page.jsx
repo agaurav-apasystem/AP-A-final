@@ -12,7 +12,7 @@ const page = () => {
                 className="title-heading animate-box animated animate__animated"
                 data-animate="animate__fadeInRight"
               >
-                Products of AP&A!
+                Products of AP&A SYSTEM!
               </h2>
               <nav className="breadcrumb">
                 <a href="/" className="gspace-2">
@@ -27,8 +27,8 @@ const page = () => {
         </div>
       </div>
 
-      {/* ✅ Updated row wrapper with centering */}
-      <div className="row row-cols-xl-3 row-cols-md-2 row-cols-1 grid-spacer-2 justify-content-center text-center g-4 mb-5">
+      <div className="hero-container">
+        <div className="row row-cols-xl-3 row-cols-md-2 row-cols-1 grid-spacer-2 justify-content-center text-center g-4 mb-5">
 
         <div className="col">
           <div
@@ -39,7 +39,7 @@ const page = () => {
               <div className="service-icon-wrapper">
                 <div className="service-icon">
                   <img
-                    src="/images/Icon-7.png"
+                    src="/images/Icon-4.png"
                     alt="Service Icon"
                     className="img-fluid"
                   />
@@ -50,7 +50,7 @@ const page = () => {
               </div>
             </div>
             <p>
-             In this project we created a SMS for our Client , Admin / Parent / Teacher / Student Portals include.
+             In this project we created a SMS for our Client, Admin / Parent / Teacher / Student Portals include.
             </p>
           </div>
         </div>
@@ -64,7 +64,7 @@ const page = () => {
               <div className="service-icon-wrapper">
                 <div className="service-icon">
                   <img
-                    src="/images/digital-marketing-icons-F4LJ4W8.png"
+                    src="/images/Icon-4.png"
                     alt="Service Icon"
                     className="img-fluid"
                   />
@@ -75,13 +75,14 @@ const page = () => {
               </div>
             </div>
             <p>
-              In this project we created a HMS for our Client , Admin / Doctor / Patient  Portals include.
+              In this project we created a HMS for our Client, Admin / Doctor / Patient  Portals include.
             </p>
           </div>
         </div>
 
 
-      </div>
+        </div>
+    </div>
     </div>
   )
 }

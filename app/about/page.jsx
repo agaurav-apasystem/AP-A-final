@@ -11,7 +11,7 @@ const page = () => {
                                 className="title-heading animate-box animated animate__animated"
                                 data-animate="animate__fadeInRight"
                             >
-                                About AP&A
+                                About AP&A SYSTEM
                             </h2>
                             <nav className="breadcrumb">
                                 <a href="/" className="gspace-2">
@@ -74,7 +74,7 @@ const page = () => {
                                     Who We Are &amp; What Drives Us
                                 </h2>
                                 <p>
-                                    At AP&A , we specialize in crafting innovative digital marketing
+                                    At AP&A SYSTEM, we specialize in crafting innovative digital marketing
                                     strategies that drive real business growth. Our about ensures your
                                     brand stays ahead in the competitive digital landscape.
                                 </p>

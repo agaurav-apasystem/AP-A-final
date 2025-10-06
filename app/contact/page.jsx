@@ -112,7 +112,7 @@ export default function Contact() {
                       </div>
                       <div className="col">
                         <input
-                          type="tel"
+                          type="number"
                           name="phone"
                           id="phone"
                           placeholder="Phone Number"

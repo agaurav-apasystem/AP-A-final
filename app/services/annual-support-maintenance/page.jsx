@@ -10,7 +10,7 @@ export default function AnnualSupportMaintenancePage() {
         <div className="banner-layout-wrapper">
           <div className="banner-layout py-5">
             <h1 className="title-heading mb-3">Annual Support & Maintenance</h1>
-            <p className="text-muted mx-auto" style={{ maxWidth: '600px' }}>
+            <p className="mx-auto" style={{ maxWidth: '600px' }}>
               Ensuring your business runs smoothly year-round with proactive support, expert maintenance, and reliable service.
             </p>
           </div>
